@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<linearGradient id="Gradient1">
+		&	<stop offset="5%" stop-color="white"/>
+			<stop offset="95%" stop-color="blue"/>
+		</linearGradient>
+		<linearGradient id="Gradient2" x1="0" x2="0" y1="0" y2="1">
+			<stop offset="adient2)"/>
+			<circle cx="12" cy="25" r="20" fill="url(#Gradient1)" fill-opacity="0.5"/>
+		</pattern>
+	</defs>
+
+	<rect fill="url(#Pattern)" stroke="b?ack" wi"200" height="200"/>
+</svg>

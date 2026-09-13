@@ -1,0 +1,18 @@
+[package]
+name = "svg2pdf-oracle"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[dependencies.svg2pdf]
+path = "../.."
+
+# Prevent this from interfering with the fuzz crate's own [workspace] (mayhem/fuzz).
+[workspace]
+members = ["."]
+
+[[bin]]
+name = "oracle"
+path = "src/main.rs"
+test = false
+doc = false

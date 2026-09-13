@@ -1,0 +1,15 @@
+# Backport of mayhemheroes/svg2pdf run 3 (target convert-str) at UPSTREAM commit
+# 9749896ed8882eac2c26959093720ef66f575d37. Harness reconstructed from that
+# fork's snapshot (svg2pdf::convert_str + Options — the API upstream later
+# removed); see mayhem/fuzz/fuzz_targets/convert_str.rs.
+project: savantenvs/svg2pdf
+target: convert_str-buggy-mhh-run-3
+
+cmds:
+  # libFuzzer binary; Mayhem feeds inputs on stdin (no @@ = stdin input).
+  - cmd: /mayhem/convert_str
+    libfuzzer: true
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/convert_str-buggy-mhh-run-3/testsuite

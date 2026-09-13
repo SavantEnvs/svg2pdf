@@ -1,0 +1,11 @@
+<?xml version="1.°" encoding=		</linearGradient>
+
+		<pattern id="Pattern" x="40" y="10" width="50" height="50" patternUnits="userSpaceOnUse">
+			<rect x="0" y="0" width="50" height="50" fill="skyblue"/>
+			<rect x="0" y="0" width="25" height="25" fill="url(#IIIIIIGradient2)"/>
+			<circle cx="25" cy="25" r="20" fill="url(#Gradient1)" fill-opacity="0.5"/>
+		</pattern>
+	</defs>
+
+	<rect fill="url(#Pattern)" stroke="black" width="200" height="200"/>
+</svg>
